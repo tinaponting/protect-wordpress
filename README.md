@@ -116,6 +116,7 @@ Love ///  Kristina Sweden::
 
 *******  💖💖 𝕌ℙ𝔻𝔸𝕋𝔼𝔻 𝔽𝕀𝕃𝔼𝕊 𝔸ℕ𝔻 𝔽𝕆𝕃𝔻𝔼ℝ𝕊 💖💖 *******
 
+* Updated:261128,htaccess1 Updated with ASN or No ASN protection.
 * Updated:261128,htaccess1 Updated 
 * Updated:261009,htaccess1 Updated
 * Updated:261004,htaccess1 Updated, Lots of Ddos :(  BLocked
